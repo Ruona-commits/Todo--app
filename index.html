@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Todo App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Tasks</h1>
+        </header>
+
+        <!-- The Progress Bar! -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <p class="progress-text">Tasks Completed: <span id="tasks-completed">0</span></p>
+        
+        <div class="input-section">
+            <input type="text" class="todo-input" placeholder="What needs to be done?">
+            <button class="add-btn">Add</button>
+        </div>
+
+        <ul class="todo-list">
+            <!-- Sample Todo Item so you can see what it looks like -->
+            <li class="todo-item">
+                <span class="todo-text">Learn JavaScript</span>
+                <button class="delete-btn">Delete</button>
+            </li>
+        </ul>
+
+        <!-- History Section (Completed Tasks) -->
+        <h3 class="history-title">Recently Completed</h3>
+        <ul class="history-list"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
